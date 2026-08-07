@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CST Registration</string>
+    <style name="Theme.SemesterReg" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF171717</item>
+        <item name="android:statusBarColor">#FF171717</item>
+        <item name="android:navigationBarColor">#FF171717</item>
+    </style>
+</resources>
