@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">CST Registration</string>
 </resources>
+=======
+<resources>
+    <string name="app_name">student_semester_registration</string>
+</resources>
+>>>>>>> 6feba39217e18538f0102399b8dfdff1142daf6f

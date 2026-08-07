@@ -1,6 +1,16 @@
 pluginManagement {
     repositories {
+<<<<<<< HEAD
         google()
+=======
+        google {
+            content {
+                includeGroupByRegex("com\\.android.*")
+                includeGroupByRegex("com\\.google.*")
+                includeGroupByRegex("androidx.*")
+            }
+        }
+>>>>>>> 6feba39217e18538f0102399b8dfdff1142daf6f
         mavenCentral()
         gradlePluginPortal()
     }
@@ -13,5 +23,9 @@ dependencyResolutionManagement {
     }
 }
 
+<<<<<<< HEAD
 rootProject.name = "SemesterReg"
+=======
+rootProject.name = "student_semester_registration"
+>>>>>>> 6feba39217e18538f0102399b8dfdff1142daf6f
 include(":app")
