@@ -4,7 +4,7 @@
             "outputFile": "com.yourname.semesterreg.app-mergeDebugResources-50:/values-v21/values-v21.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\chhet\\.gradle\\caches\\8.13\\transforms\\55eb1f5d199027658345628e3d329aae\\transformed\\core-1.13.1\\res\\values-v21\\values-v21.xml",
+                    "source": "C:\\Users\\chhet\\.gradle\\caches\\8.13\\transforms\\1bbbec661d23d6f2574f582c4dc8ad4c\\transformed\\core-1.13.1\\res\\values-v21\\values-v21.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,13",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4",

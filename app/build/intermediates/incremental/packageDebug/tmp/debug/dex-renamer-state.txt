@@ -1,4 +1,4 @@
-#Fri Aug 07 15:36:38 GMT+06:00 2026
+#Sun Aug 09 23:08:28 BTT 2026
 base.0=E\:\\android studio\\semesterreg_full\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
 base.1=E\:\\android studio\\semesterreg_full\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
 base.2=E\:\\android studio\\semesterreg_full\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\10\\classes.dex

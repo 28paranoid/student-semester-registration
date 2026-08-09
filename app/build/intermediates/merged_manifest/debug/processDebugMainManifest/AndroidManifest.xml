@@ -21,6 +21,7 @@
         android:extractNativeLibs="false"
         android:label="Semester Reg"
         android:supportsRtl="true"
+        android:testOnly="true"
         android:theme="@style/Theme.SemesterReg" >
         <activity
             android:name="com.yourname.semesterreg.MainActivity"

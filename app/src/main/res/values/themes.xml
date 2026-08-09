@@ -1,14 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-<<<<<<< HEAD
     <style name="Theme.SemesterReg" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">#FF171717</item>
         <item name="android:statusBarColor">#FF171717</item>
         <item name="android:navigationBarColor">#FF171717</item>
     </style>
 </resources>
-=======
-
-    <style name="Theme.Student_semester_registration" parent="android:Theme.Material.Light.NoActionBar" />
-</resources>
->>>>>>> 6feba39217e18538f0102399b8dfdff1142daf6f

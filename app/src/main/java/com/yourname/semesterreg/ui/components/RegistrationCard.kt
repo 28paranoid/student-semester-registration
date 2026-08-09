@@ -37,6 +37,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
+import androidx.compose.foundation.layout.offset
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -141,12 +142,12 @@ fun RegistrationCard(
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
                 // Avatars Group
-                Row {
+                Row(verticalAlignment = Alignment.CenterVertically) {
                     repeat(3) { i ->
                         Box(
                             modifier = Modifier
                                 .size(32.dp)
-                                .padding(start = if (i == 0) 0.dp else (-10).dp)
+                                .offset(x = if (i == 0) 0.dp else (-10 * i).dp)
                                 .border(2.dp, cardColor, CircleShape)
                                 .background(Color.Gray, CircleShape)
                                 .clip(CircleShape)
@@ -155,15 +156,19 @@ fun RegistrationCard(
                     Box(
                         modifier = Modifier
                             .size(32.dp)
-                            .padding(start = (-10).dp)
+                            .offset(x = (-30).dp)
                             .border(2.dp, cardColor, CircleShape)
                             .background(textColor.copy(alpha = 0.2f), CircleShape),
                         contentAlignment = Alignment.Center
                     ) {
-                        Text("+", color = textColor, style = MaterialTheme.typography.labelSmall)
+                        Text(
+                            "+",
+                            color = textColor,
+                            style = MaterialTheme.typography.labelSmall
+                        )
                     }
                 }
-                
+
                 // Status Pill
                 Surface(
                     color = Color.White.copy(alpha = 0.4f),
@@ -174,10 +179,15 @@ fun RegistrationCard(
                         style = MaterialTheme.typography.labelLarge,
                         color = textColor,
                         fontWeight = FontWeight.Medium,
-                        modifier = Modifier.padding(horizontal = 20.dp, vertical = 10.dp)
+                        modifier = Modifier.padding(
+                            horizontal = 20.dp,
+                            vertical = 10.dp
+                        )
                     )
                 }
             }
         }
     }
 }
+
+

@@ -107,22 +107,6 @@ fun LoginScreen(navController: NavController) {
             )
 
             Spacer(modifier = Modifier.weight(1f))
-
-            Text(
-                text = "Currently there is NO backend.\nAccept ANY student number and password.",
-                color = TextDarkGray,
-                style = MaterialTheme.typography.bodySmall,
-                textAlign = androidx.compose.ui.text.style.TextAlign.Center,
-                modifier = Modifier.fillMaxWidth()
-            )
-
-            Spacer(modifier = Modifier.height(8.dp))
-
-            Text(
-                text = "Version 1.0",
-                color = TextDarkGray,
-                style = MaterialTheme.typography.bodySmall
-            )
         }
     }
 }
